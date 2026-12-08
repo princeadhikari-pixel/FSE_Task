@@ -2,6 +2,11 @@
 
 FocusPulse is a lightweight daily screen-time and focus tracker built with plain HTML, CSS, and JavaScript.
 
+## Live Demo
+
+View and test the application directly in your browser without downloading any files:  
+👉 **[Launch FocusPulse Live](https://github.io)**
+
 ## Features
 
 - Log the date, screen time, focus rating, and an optional note
