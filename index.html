@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusPulse – Daily Screen Time &amp; Focus Log</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>FocusPulse</h1>
+      <p>Daily Screen Time &amp; Focus Log</p>
+    </header>
+
+    <section class="card">
+      <h2>Log Today</h2>
+      <form id="log-form" class="grid-form">
+        <label>
+          Date
+          <input type="date" id="date-input" required />
+        </label>
+        <label>
+          Screen Time (hours)
+          <input type="number" id="hours-input" step="0.25" min="0" max="24" placeholder="e.g., 4.5" required />
+        </label>
+        <label>
+          Focus Rating (1–5)
+          <select id="focus-input" required>
+            <option value="5">5 – Deep Focus</option>
+            <option value="4">4 – Good Focus</option>
+            <option value="3">3 – Average</option>
+            <option value="2">2 – Distracted</option>
+            <option value="1">1 – Very Low</option>
+          </select>
+        </label>
+        <label class="full-width">
+          Note (optional)
+          <input type="text" id="note-input" placeholder="e.g., Finished lab prep, limited social media" />
+        </label>
+        <button type="submit" class="full-width">Save Entry</button>
+      </form>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>7-Day Avg Screen Time</span>
+        <strong id="avg-hours">0.0 hrs</strong>
+      </div>
+      <div class="stat-card">
+        <span>7-Day Avg Focus</span>
+        <strong id="avg-focus">0.0 / 5</strong>
+      </div>
+      <div class="stat-card">
+        <span>Best Focus Day</span>
+        <strong id="best-day">–</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Recent Logs</h2>
+        <button type="button" id="clear-btn" class="secondary">Clear All</button>
+      </div>
+      <ul id="log-list" class="log-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
