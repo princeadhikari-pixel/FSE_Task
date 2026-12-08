@@ -5,7 +5,7 @@ FocusPulse is a lightweight daily screen-time and focus tracker built with plain
 ## Live Demo
 
 View and test the application directly in your browser without downloading any files:  
-👉 **[Launch FocusPulse Live](https://github.io)**
+👉 **[Launch FocusPulse Live](https://princeadhikari-pixel.github.io/FSE_Task/)**
 
 ## Features
 
